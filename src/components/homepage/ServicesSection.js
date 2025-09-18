@@ -41,7 +41,7 @@ export default function ServicesSection() {
         <Image src={trainImg} alt="Train Services" className={styles.cardImg} />
         <h3>Train Services</h3>
         <p>
-          Affordable and comfortable travel with India's vast railway network.
+          Affordable and comfortable travel with India is vast railway network.
         </p>
       </div>
 
